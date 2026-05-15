@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Simple Calculator</h1>
+    </div>
+    <div class="btn">
+        <input type="text" id="val1" placeholder="234">
+         <!-- <input type="text" id="operator" placeholder="Enter +,-,*,/"> -->
+         <input type="text" id="val2" placeholder="55">
+
+         
+        </div>
+    <br/>
+
+    <div class="btn-class">
+        <button onclick="Add()">Addition</button>
+        <button onclick="Sub()">Subtraction</button>
+          <button onclick="Mul()">Multiplication</button>
+            <button onclick="Div()">Divison</button>
+    </div>
+    <div class="result">
+        <h2 id="Result">Result</h2>
+    </div>
+    <script>
+        function Add(){
+            var num1=(document.getElementById("val1").value);
+            var num2=(document.getElementById("val2").value);
+            console.log(num1+num2)
+        }
+
+        function Sub(){
+            var num1=(document.getElementById("val1").value);
+            var num2=(document.getElementById("val2").value);
+            var result=num1-num2
+            document.getElementById("Result").innerHTML=`Result : ${result}`
+
+
+            console.log(num1-num2)
+        }
+        function Mul(){
+            var num1=(document.getElementById("val1").value);
+            var num2=(document.getElementById("val2").value);
+            console.log(num1*num2)
+            document.getElementById("Result").innerHTML=`Result : ${result}`
+        }
+       
+        function Div(){
+             var num1=(document.getElementById("val1").value);
+            var num2=(document.getElementById("val2").value);
+            console.log(num1/num2)
+            document.getElementById("Result").innerHTML=`Result : ${result}`
+        }
+        
+    </script>
+</body>
+</html>

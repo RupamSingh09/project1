@@ -1,0 +1,59 @@
+body{
+    margin: 0px;
+    padding: 0px;
+}
+.container{
+    background-color: #000;
+    color: beige;
+    text-align: center;
+    margin:0px;
+    padding: 40px;
+
+    animation: ease-out abc 2s;
+    /* transform: rotate3d(1,0,0,180deg); */
+
+    
+}
+@keyframes abc {
+        from{
+        opacity: 0;
+        transform: translateY(30px);
+
+        
+        }
+            to{
+                opacity: 1;
+        transform: translatex(30px);
+
+
+            }
+        
+    }
+header{
+    margin: 20px;
+    padding: 10px;
+    display:flex;
+    justify-content: space-between;
+}
+.card{
+    display: flex;
+    gap: 10px;
+}
+h1{
+    animation: cubic-bezier(0.3,0.2, 0.165, 1) ccc 3s;
+    /* height: 400px; */
+}
+@keyframes ccc{
+    0%{
+        right: 30px;
+        background-color: aqua;
+    }
+    40%{
+        left: 40px;
+        background-color: azure;
+    }
+    100%{
+        bottom:50px;
+
+    }
+}

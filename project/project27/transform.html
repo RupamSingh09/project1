@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            width:400px;
+            height: 400px;
+            background-color: beige;
+            border: 2px solid black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: auto;
+            transition: all 3s linear 1s;
+        }
+         .box:hover{
+            /* transform: rotate(45deg); */
+            /* neg : anticlockwise */
+            /* transform: scale(2); */
+            /* transform: skew(45deg); */
+            /* transform: translate(500px); */
+            /* neg : opp direction */
+            /* transform: translate(0,-500px); */
+            /* neg upar , positive niche */
+            transform: translate(500px, 500px);
+        }
+        p{
+            font-size: 36px;
+
+        }
+        .container{
+            height: 100vh;
+            width: 100vw;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+                }
+        </style>
+</head>
+<body>
+    <div class="container">
+    <div class="box">
+        <p>This is Code Help's box</p>
+    </div>
+    </div>
+</body>
+</html>

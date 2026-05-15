@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    body {
+  margin: 0;
+  font-family: Arial;
+}
+
+nav {
+  background: #2c3e50;
+  padding: 15px;
+  text-align: center;
+}
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+nav a:hover {
+  color: orange;
+}
+section {
+    display: none;
+  padding: 20px;
+}
+section:target {
+  display: block;
+}
+#home {
+  display: block;
+}
+
+
+.card {
+  max-width: 700px;
+  margin: auto;
+  background: #f4f4f4;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+</style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>NEPAL</h1>
+   
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#contact">Contact</a>
+  <a href="#sign up">Sign Up</a>
+  <a href="# login">Login</a>
+</nav>
+</div>
+<section id="home">
+    <div class="card">
+  <h1>Welcome to Nepal</h1>
+   
+  
+    <p>Nepal is famous for Mount Everest, natural beauty and culture.</p>
+    </div>
+</section>
+
+<section id="about">
+  <div class="card">
+    <h1>About Nepal</h1>
+    <p>
+        Nepal, the landlocked multiethnic, multilingual, multi-religious country, is situated north of India in the Himalayas, in the region where, about 40 to 50 million years ago, the Indian subcontinent crashed into Asia. Because of that accident, Nepal has some of the world's highest mountains, including Sagarmatha (Mt. Everest, 8848m, which it shares with Tibet (by now a province of China). The highest mountain on Earth is towering above populated valleys and forested plains.
+Somewhere here in the Kapilavastu district, there is a place called Lumbini, where Queen Mayadevi is said to have given birth to Siddhartha Gautama, better known as Buddha, around 500 BC.
+
+Nepal can be divided broadly into three ecological zones: the lowland, the midland and the highland.
+The altitude of the Himalayan region (the highlands) ranges from 4877 m - 8848 m; it includes 8 of the highest 14 peaks in the world that exceed heights of 8000 meters, including Mount Everest.
+The Lower Himalayan region accounts for about 64 percent of total land area, which is formed by the Mahabharat range that soars up to 4877 m and the lower Churia range (Sivalik Hills).
+The lowland Terai, the flat river plain of the Ganges with a belt of marshy grasslands, savannas, and forests, occupies about 17 percent of the country's total land area.
+    </p>
+  </div>
+</section>
+
+
+<section id="contact">
+  <div class="card">
+    <h1>Contact</h1>
+    <input placeholder="Your Name"><br><br>
+    <input placeholder="Your Email"><br><br>
+    <textarea placeholder="Message"></textarea><br><br>
+    <button>Send</button>
+  </div>
+</section>
+
+
+<section id="signup">
+  <div class="card">
+    <h1>Signup</h1>
+    <input placeholder="Username"><br><br>
+    <input placeholder="Email"><br><br>
+    <input type="password" placeholder="Password"><br><br>
+    <button>Create Account</button>
+  </div>
+</section>
+
+
+<section id="login">
+  <div class="card">
+    <h1>Login</h1>
+    <input placeholder="Email"><br><br>
+    <input type="password" placeholder="Password"><br><br>
+    <button>Login</button>
+  </div>
+</section>
+
+</body>
+
+</html>

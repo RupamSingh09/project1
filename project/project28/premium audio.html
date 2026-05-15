@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Nebula | Premium Audio Gear</title>
+  <style>
+    /* ----- RESET & GLOBAL ----- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #faf9fc;
+      font-family: system-ui, 'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, 'Roboto', sans-serif;
+      color: #1a1e2b;
+      line-height: 1.5;
+      scroll-behavior: smooth;
+    }
+
+    /* ----- TYPOGRAPHY & UTILITIES ----- */
+    h1, h2, h3 {
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+
+    .section {
+      padding: 5rem 0;
+    }
+
+    .section-title {
+      font-size: 2.2rem;
+      text-align: center;
+      margin-bottom: 3rem;
+      background: linear-gradient(135deg, #1e1b4b, #3316d5);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #262092;
+      color: white;
+      font-weight: 600;
+      padding: 0.9rem 2rem;
+      border-radius: 40px;
+      text-decoration: none;
+      transition: all 0.25s ease;
+      border: none;
+      cursor: pointer;
+      font-size: 1rem;
+      letter-spacing: 0.3px;
+      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.05);
+    }
+
+    .btn-primary {
+      background: #6c47ff;
+      box-shadow: 0 8px 20px rgba(108, 71, 255, 0.25);
+    }
+
+    .btn-primary:hover {
+      background: #5336d9;
+      transform: translateY(-3px);
+      box-shadow: 0 15px 25px rgba(108, 71, 255, 0.35);
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 2px solid #6c47ff;
+      color: #6c47ff;
+      box-shadow: none;
+    }
+
+    .btn-outline:hover {
+      background: #6c47ff10;
+      transform: translateY(-2px);
+      border-color: #5336d9;
+      color: #5336d9;
+    }
+
+    /* ----- HEADER & NAVIGATION (pure CSS)----- */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.5rem 0;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-size: 1.8rem;
+      font-weight: 700;
+      background: linear-gradient(130deg, #2d1b69, #a855f7);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+      letter-spacing: -0.5px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 500;
+      color: #2c2a4a;
+      transition: 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: #6c47ff;
+    }
+
+    /* hero section */
+    .hero {
+      background: linear-gradient(145deg, #ffffff 0%, #f5f3ff 100%);
+      border-radius: 0 0 3rem 3rem;
+    }
+
+    .hero-grid {
+      display: flex;
+      align-items: center;
+      gap: 3rem;
+      flex-wrap: wrap;
+      justify-content: space-between;
+    }
+
+    .hero-content {
+      flex: 1;
+      min-width: 260px;
+    }
+
+    .hero-badge {
+      background: #e9e4ff;
+      color: #6c47ff;
+      display: inline-block;
+      padding: 0.3rem 1rem;
+      border-radius: 40px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 1.2rem;
+    }
+
+    .hero-content h1 {
+      font-size: 3.5rem;
+      line-height: 1.2;
+      margin-bottom: 1.2rem;
+      color: #0f172a;
+    }
+
+    .hero-highlight {
+      background: linear-gradient(120deg, #6c47ff, #b45eff);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .hero-desc {
+      font-size: 1.1rem;
+      color: #334155;
+      margin-bottom: 2rem;
+      max-width: 500px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .hero-visual {
+      flex: 1;
+      background: rgba(108, 71, 255, 0.04);
+      border-radius: 3rem;
+      padding: 1.5rem;
+      min-width: 260px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .card-audio {
+      background: white;
+      border-radius: 2rem;
+      box-shadow: 0 25px 40px -12px rgba(0, 0, 0, 0.15);
+      padding: 1.8rem;
+      width: 100%;
+      max-width: 320px;
+      text-align: center;
+      transition: transform 0.2s;
+    }
+
+    .card-audio:hover {
+      transform: scale(1.02);
+    }
+
+    .audio-icon {
+      font-size: 4rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .audio-title {
+      font-size: 1.5rem;
+      font-weight: 700;
+    }
+
+    .audio-price {
+      color: #6c47ff;
+      font-weight: 700;
+      font-size: 1.6rem;
+      margin: 0.7rem 0;
+    }
+
+    .rating {
+      color: #fbbf24;
+      letter-spacing: 2px;
+    }
+
+    /* features section */
+    .features-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: center;
+    }
+
+    .feature-card {
+      background: white;
+      border-radius: 2rem;
+      padding: 2rem 1.5rem;
+      flex: 1 1 260px;
+      transition: all 0.25s;
+      box-shadow: 0 5px 18px rgba(0, 0, 0, 0.03);
+      border: 1px solid #edeef2;
+      text-align: center;
+    }
+
+    .feature-card:hover {
+      border-color: #d9ceff;
+      box-shadow: 0 20px 30px -14px rgba(108, 71, 255, 0.12);
+      transform: translateY(-6px);
+    }
+
+    .feature-icon {
+      font-size: 2.8rem;
+      margin-bottom: 1rem;
+    }
+
+    .feature-card h3 {
+      font-size: 1.5rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .feature-card p {
+      color: #475569;
+    }
+
+    /* showcase gallery */
+    .showcase-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: center;
+      margin-top: 1rem;
+    }
+
+    .product-item {
+      background: white;
+      border-radius: 1.5rem;
+      overflow: hidden;
+      width: 260px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+      transition: all 0.2s;
+      border: 1px solid #eceef5;
+    }
+
+    .product-item:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 30px -12px rgba(0, 0, 0, 0.12);
+    }
+
+    .product-img {
+      background: linear-gradient(135deg, #f1efff, #ffffff);
+      height: 200px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 4rem;
+    }
+
+    .product-info {
+      padding: 1.2rem;
+    }
+
+    .product-info h4 {
+      font-size: 1.25rem;
+      margin-bottom: 0.3rem;
+    }
+
+    .product-price {
+      font-weight: 700;
+      color: #6c47ff;
+      margin-top: 0.5rem;
+    }
+
+    /* CTA section */
+    .cta-section {
+      background: linear-gradient(115deg, #10101e, #1f1b3a);
+      color: white;
+      border-radius: 3rem;
+      margin: 2rem 2rem 5rem;
+      padding: 3rem 2rem;
+      text-align: center;
+    }
+
+    .cta-section h2 {
+      font-size: 2.2rem;
+      margin-bottom: 1rem;
+    }
+
+    .cta-section p {
+      opacity: 0.85;
+      max-width: 550px;
+      margin: 0 auto 2rem auto;
+    }
+
+    .cta-btn {
+      background: #ffb347;
+      color: #1e1b2f;
+      box-shadow: 0 8px 18px rgba(255, 180, 71, 0.3);
+    }
+
+    .cta-btn:hover {
+      background: #ffa01e;
+      transform: translateY(-3px);
+    }
+
+    /* footer */
+    .footer {
+      background: #0e0c1a;
+      color: #b9b4cf;
+      padding: 3rem 0 2rem;
+      border-radius: 2rem 2rem 0 0;
+      margin-top: 2rem;
+    }
+
+    .footer-content {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    .footer-logo {
+      font-size: 1.6rem;
+      font-weight: 700;
+      background: linear-gradient(125deg, #c4b5fd, #a78bfa);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 2rem;
+    }
+
+    .footer-links a {
+      text-decoration: none;
+      color: #cbc3e9;
+      transition: 0.2s;
+    }
+
+    .footer-links a:hover {
+      color: white;
+    }
+
+    .copyright {
+      text-align: center;
+      margin-top: 2rem;
+      font-size: 0.85rem;
+      border-top: 1px solid #2a2742;
+      padding-top: 2rem;
+    }
+
+    /* responsive design */
+    @media (max-width: 850px) {
+      .navbar {
+        flex-direction: column;
+        gap: 1rem;
+      }
+      .nav-links {
+        gap: 1.5rem;
+      }
+      .hero-content h1 {
+        font-size: 2.5rem;
+      }
+      .section-title {
+        font-size: 1.9rem;
+      }
+      .cta-section {
+        margin: 2rem 1rem 3rem;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 0 1.2rem;
+      }
+      .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .btn {
+        text-align: center;
+      }
+      .footer-content {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+
+    /* simple hover ring effect */
+    a, button {
+      transition: all 0.2s;
+    }
+  </style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="container">
+    <nav class="navbar">
+      <div class="logo">✨ NEBULA AUDIO</div>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Products</a></li>
+        <li><a href="#">Features</a></li>
+        <li><a href="#">Studio</a></li>
+        <li><a href="#">Support</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <!-- hero main -->
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-content">
+        <div class="hero-badge">🌟 New Era of Sound</div>
+        <h1>Immerse yourself in<br><span class="hero-highlight">pure sonic gravity</span></h1>
+        <p class="hero-desc">Wireless, lossless, limitless. Experience studio-grade audio that travels with you — designed for creators, dreamers, and deep listeners.</p>
+        <div class="hero-buttons">
+          <a href="#" class="btn btn-primary">Shop collection →</a>
+          <a href="#" class="btn btn-outline">Hear the difference</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="card-audio">
+          <div class="audio-icon">🎧</div>
+          <div class="audio-title">NEBULA Studio</div>
+          <div class="rating">★★★★★ 4.9</div>
+          <div class="audio-price">$349</div>
+          <div style="font-size:0.85rem; color:#4b5563;">Adaptive ANC · 40h battery</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- features section -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Engineered for emotion</h2>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">🌀</div>
+          <h3>360° Spatial Audio</h3>
+          <p>Incredible depth and realism with dynamic head‑tracking, placing every instrument around you.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">⚡</div>
+          <h3>Adaptive EQ</h3>
+          <p>Real‑time tuning that adjusts to your ear shape and environment for perfect clarity.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🔋</div>
+          <h3>All‑Day Power</h3>
+          <p>Up to 45 hours of continuous playback + quick charge: 10 min for 6 hours of music.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🌊</div>
+          <h3>Ultra‑Low Latency</h3>
+          <p>Game & stream without delay — Bluetooth 5.3 with lossless codec support.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- product showcase (additional items) -->
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      <h2 class="section-title">Iconic collection</h2>
+      <div class="showcase-grid">
+        <div class="product-item">
+          <div class="product-img">🎧</div>
+          <div class="product-info">
+            <h4>NEBULA Over‑Ear</h4>
+            <p>Memory foam, premium leather, studio soundstage</p>
+            <div class="product-price">$249</div>
+          </div>
+        </div>
+        <div class="product-item">
+          <div class="product-img">🎵</div>
+          <div class="product-info">
+            <h4>NEBULA Buds Pro</h4>
+            <p>True wireless + active noise cancellation, IPX5</p>
+            <div class="product-price">$179</div>
+          </div>
+        </div>
+        <div class="product-item">
+          <div class="product-img">🔊</div>
+          <div class="product-info">
+            <h4>Aether Speaker</h4>
+            <p>Omnidirectional 360° sound, smart home ready</p>
+            <div class="product-price">$299</div>
+          </div>
+        </div>
+        <div class="product-item">
+          <div class="product-img">🎙️</div>
+          <div class="product-info">
+            <h4>Studio Mic One</h4>
+            <p>Professional condenser, perfect for creators</p>
+            <div class="product-price">$129</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- testimonial / stat area (pure CSS visual) -->
+  <section class="section">
+    <div class="container">
+      <div style="background: #f1edfe; border-radius: 3rem; padding: 2.5rem 1.5rem; text-align: center;">
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-around; gap: 2rem;">
+          <div>
+            <div style="font-size: 2.5rem; font-weight: 800; color: #3b2b6b;">20K+</div>
+            <div style="color: #2d3a5e;">Happy audiophiles</div>
+          </div>
+          <div>
+            <div style="font-size: 2.5rem; font-weight: 800; color: #3b2b6b;">4.96⭐</div>
+            <div style="color: #2d3a5e;">Global rating</div>
+          </div>
+          <div>
+            <div style="font-size: 2.5rem; font-weight: 800; color: #3b2b6b;">12+</div>
+            <div style="color: #2d3a5e;">Design awards</div>
+          </div>
+          <div>
+            <div style="font-size: 2.5rem; font-weight: 800; color: #3b2b6b;">100%</div>
+            <div style="color: #2d3a5e;">Carbon neutral shipping</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- unique "why choose us" extra content (only html/css) -->
+  <section class="section" style="padding-top: 0rem;">
+    <div class="container">
+      <div style="display: flex; flex-wrap: wrap; gap: 2rem; align-items: center;">
+        <div style="flex: 1; min-width: 240px;">
+          <div style="font-size: 3rem; margin-bottom: 1rem;">🎶</div>
+          <h3 style="font-size: 1.8rem; margin-bottom: 1rem;">Hi‑Res Audio <br>certified</h3>
+          <p style="color: #2c3e66;">Every detail matters. Our drivers reproduce frequencies up to 40kHz, giving you a transcendent listening experience indistinguishable from the master recording.</p>
+          <a href="#" style="display: inline-block; margin-top: 1.2rem; color: #6c47ff; font-weight: 600; text-decoration: none;">Learn more →</a>
+        </div>
+        <div style="flex: 1; background: linear-gradient(125deg, #f9f8ff, #ffffff); border-radius: 2rem; padding: 1.8rem; min-width: 240px; border: 1px solid #eae6ff;">
+          <div style="font-weight: 700; font-size: 1.3rem;">✨ Crafted with intention</div>
+          <ul style="margin-top: 1rem; list-style: none;">
+            <li style="margin-bottom: 0.7rem;">✓ Recycled aluminum body</li>
+            <li style="margin-bottom: 0.7rem;">✓ Vegan leather / bio‑based materials</li>
+            <li style="margin-bottom: 0.7rem;">✓ Replaceable battery & earpads</li>
+            <li>✓ 3‑year warranty included</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <div class="cta-section">
+    <h2>Join the Nebula collective</h2>
+    <p>Subscribe for immersive sonic stories, early access, and exclusive discounts.</p>
+    <a href="#" class="btn cta-btn">Get 15% off first order →</a>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-logo">✨ NEBULA</div>
+      <div class="footer-links">
+        <a href="#">About</a>
+        <a href="#">Press</a>
+        <a href="#">Sustainability</a>
+        <a href="#">Contact</a>
+        <a href="#">Privacy</a>
+      </div>
+      <div style="display: flex; gap: 1rem;">
+        <span>📱</span>
+        <span>🐦</span>
+        <span>📷</span>
+        <span>🎵</span>
+      </div>
+    </div>
+    <div class="copyright">
+      © 2025 Nebula Audio — designed for pure emotion. All trademarks belong to their respective owners.
+    </div>
+  </div>
+</footer>
+
+<!-- tiny decorative extra: no javascript, pure css interactive hover states only -->
+</body>
+</html>

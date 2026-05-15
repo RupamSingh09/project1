@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Calculator</title>
+</head>
+<body>
+
+    <h1>Simple Calculator</h1>
+
+    <input type="number" id="val1" placeholder="Enter first number">
+
+    <input type="text" id="operator" placeholder="+ , - , * , /">
+
+    <input type="number" id="val2" placeholder="Enter second number">
+
+    <br><br>
+
+    <button onclick="Calculate()">Calculate</button>
+
+    <h2 id="result">Result:</h2>
+
+    <script>
+
+        function Calculate(){
+
+            var num1 = Number(document.getElementById("val1").value);
+
+            var num2 = Number(document.getElementById("val2").value);
+
+            var op = document.getElementById("operator").value;
+
+            var answer;
+
+            if(op == "+"){
+                answer = num1 + num2;
+            }
+
+            else if(op == "-"){
+                answer = num1 - num2;
+            }
+
+            else if(op == "*"){
+                answer = num1 * num2;
+            }
+
+            else if(op == "/"){
+                answer = num1 / num2;
+            }
+
+            else{
+                answer = "Invalid Operator";
+            }
+
+            document.getElementById("result").innerHTML =
+            "Result: " + answer;
+        }
+
+    </script>
+
+</body>
+
+</body>
+</html>

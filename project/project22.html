@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            margin: 0px auto;
+            padding: 0px;
+            background-color: rgb(185, 185, 157);
+            font-family: Arial, Helvetica, sans-serif;
+
+        }
+
+        header {
+            background-color: black;
+            color: white;
+            margin: 0px;
+            padding: 20px;
+            /* display: flex; */
+            justify-content: center;
+            text-align: center;
+            font-size: 10px;
+
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 20px;
+            width: 90%;
+            margin: 20px auto;
+        }
+
+
+
+        .card {
+            background-color: white;
+            background: white;
+            padding: 20px;
+            border-radius: 6px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+
+
+
+
+        .points {
+            margin: 8px auto;
+            color: rgb(8, 8, 107);
+        }
+
+
+
+
+        .links {
+            margin: 8px auto;
+            color: rgb(26, 26, 135);
+        }
+
+
+        footer {
+            background: #293847;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            
+            font-family: Arial, Helvetica, sans-serif
+        }
+        h2{
+            border-bottom:2px solid black;
+            padding-bottom: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <header> 
+        <h1>MY PERSONAL BLOG</h1>
+        <p >Sharing thoughts and idea</p>
+    
+
+    </header>
+    <div class="container">
+        <div class="left ">
+            <div class="card">
+
+                <h2>Getting started with web development</h2>
+                Getting Started with Web Development
+                January 15, 2026 •̀ 5 min read
+                Web development is an exciting journey! In this post, I'll share my experience learning HTML and CSS.
+                It's
+                amazing how you can create beautiful websites with just these two technologies...</br>
+
+                <a href="index.html" class="read">Read More→</a>
+            </div>
+
+            <div class="card">
+                <h2>The power of CSS Flexbox</h2>
+                January 10, 2026 •̀ 4 min read. Flexbox makes layout design simple and responsive....</br>
+                <!-- dot -->
+
+                <a href="index.html" class="read">Read More→</a>
+                <!-- arrow -->
+
+            </div>
+                        <div class="card">
+                <h2>Design tips for beginners</h2>
+                January 5, 2026 •̀ 6 min read. Improve your design with simple and effective tips...</br>
+                <a href="index.html" class="read">Read More→</a>
+            </div> 
+        </div>
+        <div class="right">
+            <div class="card">
+                <h2>About me</h2>
+
+                <hr>
+
+                Hi! I'm a passionate web developer ,learning and sharing my journey.
+            </div>
+            <div class="card">
+                <h2 >Categories</h2>
+                
+
+                <div class="points">WEB DEVELOPMENT</div><hr>
+                <div class="points">CSS TIPS</div><hr>
+                <div class="points">DESIGN</div><hr>
+                <div class="points">BEGINNERS GUIDE</div><hr>
+                <div class="points">JAVASCRIPT BASICS</div><hr>
+            </div>
+            <div class="card">
+                <h2>Recent Posts</h2>
+                <hr>
+                <!-- hr edit -->
+                <div class="links">Getting started with web dev</div><hr>
+                <div class="links">CSS Grid vs Flexbox</div><hr>
+                <div class="links">10 HTML Tips</div><hr>
+                <div class="links">Float vs clear</div><hr>
+                <div class="links">PPi vs DPi</div><hr>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <h3> © 2024 My Simple Blog. All rights reserved.</h3>
+    </footer>
+
+</body>
+
+</html>
